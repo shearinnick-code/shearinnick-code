@@ -32,3 +32,7 @@ projects, live updates, and per-person privacy. Next.js, Supabase and Vercel.
 - Write the decision down before building it
 - Measure first, then change the number
 - Cut content, never promise features
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/nickshearin/)
