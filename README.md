@@ -26,7 +26,7 @@ A cross-device weekly planner with optional Google Calendar sync, shared househo
 projects, live updates, and per-person privacy. Next.js, Supabase and Vercel.
 
 - **[Design write-up](https://github.com/shearinnick-code/planner-showcase)**: privacy, live sync, Google Calendar and sign-in
-- The code is private. Screenshots are coming.
+- The code is private; the write-up includes demo screenshots
 
 ## How I work
 
