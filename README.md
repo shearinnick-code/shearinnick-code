@@ -25,7 +25,8 @@ moves along the map. Missing a day never sends you backwards.
 A cross-device weekly planner with optional Google Calendar sync, shared household lists and
 projects, live updates, and per-person privacy. Next.js, Supabase and Vercel.
 
-- The code is private. A design write-up and screenshots are coming.
+- **[Design write-up](https://github.com/shearinnick-code/planner-showcase)**: privacy, live sync, Google Calendar and sign-in
+- The code is private. Screenshots are coming.
 
 ## How I work
 
