@@ -1,12 +1,12 @@
 # Hi, I'm Nick Shearin
 
 I design and build small, finished things: games, phone widgets and planning tools.
-I work in the open where I can, and I write down why each decision was made.
+I prefer using Claude code but I am exploring tools in my building journey.
 
 ## What I'm building
 
-### TOWER-01: a glass tower defence
-A tower defence with 48 upgrades, designed and balanced by measurement rather than by feel.
+### Glass TD: a glass tower defense
+A tower defense with 48 tactical upgrades, designed and balanced by measurement rather than by feel. Simple and intuitive for new players; depth and strategy for veterans.
 Every balance finding is dated in a log, and the game records playtest runs so the next design
 decision reads from real play.
 
